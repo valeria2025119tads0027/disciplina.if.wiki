@@ -31,13 +31,19 @@ O projeto tem como finalidade melhorar o aplicativo SUAP, utilizado pelo IFPI pa
 
 
 # 4. Visão Geral do Produto
-
-
+O produto é uma solução digital desenvolvida para modernizar e dar transparencia à gestão de infrações disciplinares no meio institucional. O foco é garantir que os direitos e deveres dos estudantes, previstos na Organização Didática, sejam aplicados de forma ágil, organizada e rastreável.
 
 
 ## 4.1 Perspectiva do Projeto
+O projeto não é um sistema isolado, ele atua como um braço de aopoio à Direção de Ensino e à Coordenação Pedagógica. Ele digitaliza o fluxo que hoje muitas vezes é manual, integrando desde o momento em que um servidor presencia uma infração até o encerramento do processo administrativ, garantindo que o contraditorio e a ampla defesa sejam resppeitados eletronicamente.
+
 
 ## 4.2 Resumo dos Recursos
+| Registro de Ocorrências | Formalização rápida de incidentes por servidores
+| Gestão de Processos | Acompanhamento do status de cada infração
+| Módulo de notificação | Avisos automáticos para alunos e responsáveis sobre as infrações
+| Histórico disciplinar | Prontuário digital para consulta das penalidades aplicadas
+
 
 # 5. Recursos do Produto (Funcionalidades)
 
