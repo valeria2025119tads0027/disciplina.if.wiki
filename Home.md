@@ -40,18 +40,44 @@ O projeto não é um sistema isolado, ele atua como um braço de aopoio à Dire�
 
 ## 4.2 Resumo dos Recursos
 | Registro de Ocorrências | Formalização rápida de incidentes por servidores
+| --- | --- |
 | Gestão de Processos | Acompanhamento do status de cada infração
 | Módulo de notificação | Avisos automáticos para alunos e responsáveis sobre as infrações
 | Histórico disciplinar | Prontuário digital para consulta das penalidades aplicadas
 
 
 # 5. Recursos do Produto (Funcionalidades)
+| Formulário de Infrações | Permite anexar evidências (fotos, relatos, etc) e classificar a falta segundo o regimento
+| --- | --- |
+| Workflow de Aprovação | O processo tramita automaticamente do professor para a coordenação e, se necessário, para a Direção Geral
+| Controle de Prazos | O sistema bloqueia ou sinaliza ações fora dos prazos regimentais (como o tempo de resposta do aluno)
+| Emissão de Documentos | Geração automática de termos de advertência, suspensão ou guias de transferência por motivo disciplinar
+| Dashboard Colsultivo | Visão geral para a gestão identificar turmas ou períodos com maior índice de ocorrências
+
+
 
 # 6. Restrições
+As restrições são as "regras e limites" que devem ser obedecidos durante o desenvolvimento.
+
 ## 6.1 Restrições de Design
+| Padronização Visual | A interface deve seguir a identidade visual do IFPI
+| --- | --- |
+| Responsividade | O sistema deve ser totalmente funcional em dispositivos móveis, facilitando o uso por inspetores e professores nos corredores ou salas
+| Acessiblidade | Deve seguir as diretrizes do e-MAG (Modelo de Acessibilidade em Governo Eletrônico)
 
 ## 6.2 Restrições de Segurança
+| Privacidade de Dados (LGPD) | Informações sobre infrações disciplinares são sensíveis; apenas usuários com perfis específicos (Coordenação/Direção) podem visualizar o histórico completo de um aluno
+| --- | --- |
+| Autenticação | O acesso deve ser feito exclusivamente via login institucional para garantir a validade jurídica dos registros
+| Integridade | Uma vez que um processo é encerrado, os registros não podem ser alterados, apenas consultados
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas
+## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+| Desenvolvimento ágil | O projeto deve ser construído em iterações (Sprints), permitindo feedback constante da coordenação disciplinar
+| --- | --- |
+| Stack Tecnológica | Priorizar ferramentas de código aberto e documentação técnica clara para facilitar a manutenção pela equipe de TI do campus
+| Versionamento | Todo o código e documentação devem ser mantidos no GitHub (assim como o link do projeto)
+
+
+
 
 
