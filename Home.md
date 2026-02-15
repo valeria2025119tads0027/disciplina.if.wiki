@@ -56,15 +56,60 @@ O projeto não é um sistema isolado, ele atua como um braço de aopoio à Dire�
 
 
 # 6. Casos de Uso
-
+Os Casos de Uso descrevem as interações entre os usuários (atores) e o sistema SUAP modernizado, garantindo que o fluxo disciplinar siga as etapas legais de advertência oral, escrita, suspensão e cancelamento de matrícula.
 
 ## 6.1 Diagrama de Casos de Uso
 
-<img width="817" height="721" alt="Captura de Tela (22)" src="https://github.com/user-attachments/assets/45c3f005-a99c-4f74-9f9d-3e1afc33ef12" />
+
+
+<img width="817" height="721" alt="Image" src="https://github.com/user-attachments/assets/cf3e6f03-3aa4-4d1d-8367-a183db21b839" />
+
 
 
 ## 6.2 Fluxo de Casos de Uso
 
+1. Registro de Infração
+
+Ator principal: Professor ou Coordenador de Curso 
+
+Fluxo:
+1. O usuário acessa o prontuário do aluno no SUAP.
+2. O sistema exibe o histórico (se já houve advertência oral).
+3. O usuário registra o fato e classifica a infração conforme o catálogo da Organização Didática.
+4. Se for a segunda infração leve, o sistema sugere automaticamente a Advertência Escrita.
+5. O sistema encaminha o processo para a Direção de Ensino.
+
+2. Ciência Digital do Responsável
+
+Ator Principal: Pais/Responsável
+
+Fluxo:
+1. O sistema envia uma Notificação Push e SMS para o celular cadastrado do pai/mãe.
+2. O Responsável acessa o link seguro (sem necessidade de login complexo, via token).
+3. O Responsável lê o relato da infração e a fundamentação legal.
+4. O Responsável clica em "Dar Ciência Digital" (Assinatura Eletrônica).
+5. O sistema registra o IP, data e hora da ciência, anexando-o ao processo.
+
+3. Oficialização de Suspensão (caso o aluno seja menor de idade)
+
+Atores: Pedagogia e Responsável
+
+Fluxo:
+1. O sistema bloqueia preventivamente o acesso do aluno a certas funções acadêmicas.
+2. A Pedagogia agenda, via sistema, a reunião obrigatória com os pais.
+3. Após a reunião presencial, o Pedagogo marca no sistema: "Reunião Realizada - Responsável Ciente".
+4. A Direção de Ensino libera o Termo de Suspensão final.
+5. O sistema atualiza a situação do aluno para "Suspenso" e notifica os professores das disciplinas afetadas.
+
+4. Cancelamento de Matrícula
+
+Ator principal: Direção Geral
+
+Fluxo:
+1. Após o esgotamento de todas as sanções anteriores (Art. 138 e 141 da Org. Didática), o processo é enviado à DG.
+2. A Direção Geral analisa o histórico digital completo (provas e ciências assinadas pelos pais).
+3. A DG clica em "Homologar Desligamento".
+4. O sistema encerra a matrícula e gera a guia de transferência automática.
 
 
 
