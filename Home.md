@@ -55,23 +55,35 @@ O projeto não é um sistema isolado, ele atua como um braço de aopoio à Dire�
 | Dashboard Colsultivo | Visão geral para a gestão identificar turmas ou períodos com maior índice de ocorrências
 
 
+# 6. Casos de Uso
 
-# 6. Restrições
+
+## 6.1 Diagrama de Casos de Uso
+
+<img width="817" height="721" alt="Captura de Tela (22)" src="https://github.com/user-attachments/assets/45c3f005-a99c-4f74-9f9d-3e1afc33ef12" />
+
+
+## 6.2 Fluxo de Casos de Uso
+
+
+
+
+# 7. Restrições
 As restrições são as "regras e limites" que devem ser obedecidos durante o desenvolvimento.
 
-## 6.1 Restrições de Design
+## 7.1 Restrições de Design
 | Padronização Visual | A interface deve seguir a identidade visual do IFPI
 | --- | --- |
 | Responsividade | O sistema deve ser totalmente funcional em dispositivos móveis, facilitando o uso por inspetores e professores nos corredores ou salas
 | Acessiblidade | Deve seguir as diretrizes do e-MAG (Modelo de Acessibilidade em Governo Eletrônico)
 
-## 6.2 Restrições de Segurança
+## 7.2 Restrições de Segurança
 | Privacidade de Dados (LGPD) | Informações sobre infrações disciplinares são sensíveis; apenas usuários com perfis específicos (Coordenação/Direção) podem visualizar o histórico completo de um aluno
 | --- | --- |
 | Autenticação | O acesso deve ser feito exclusivamente via login institucional para garantir a validade jurídica dos registros
 | Integridade | Uma vez que um processo é encerrado, os registros não podem ser alterados, apenas consultados
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 | Desenvolvimento ágil | O projeto deve ser construído em iterações (Sprints), permitindo feedback constante da coordenação disciplinar
 | --- | --- |
 | Stack Tecnológica | Priorizar ferramentas de código aberto e documentação técnica clara para facilitar a manutenção pela equipe de TI do campus
